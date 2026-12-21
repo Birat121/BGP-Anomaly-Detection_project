@@ -1,0 +1,17 @@
+feature,mean_abs_shap
+path_count,0.025956126221560117
+avg_as_path_length,0.01856375804595896
+prefixes_with_multiple_paths,0.01341604797879307
+max_paths_per_prefix,0.011970366637368321
+max_as_path_length,0.010469193573302376
+max_alternative_paths,0.009893038179228689
+unique_next_hops,0.008358478044178295
+paths_removed,0.004218910541928253
+best_path_changes,0.0028825628686098164
+paths_added,0.002848242486938293
+prefix_count,0.002427142693890753
+origin_set_changes,0.0002176194585068025
+moas_prefix_count,0.0
+prefix_appearances,0.0
+prefix_disappearances,0.0
+new_path_to_multipath_prefix,0.0

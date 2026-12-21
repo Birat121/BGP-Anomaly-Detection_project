@@ -1,0 +1,48 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa
+id_ed25519
+secrets.*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Raw experimental data
+datasets/raw/
+datasets/automated_runs/
+automated_runs/
+*.pcap
+*.pcapng
+
+# Large GNS3 and VM files
+*.qcow2
+*.vmdk
+*.vdi
+*.ova
+*.ovf
+
+# Temporary files
+*.log
+*.tmp

@@ -1,0 +1,26 @@
+Normal training rows: 336
+Evaluation rows: 422
+Unique evaluation vectors: 11
+Score max error vs saved: 8.33e-17
+SHAP additivity max error: 1.44e-15
+Example: {'experiment': 'prefix_hijack', 'run_id': 'run_20261112_202923_983198', 'phase': 'attack', 'filename': 'bgp_0001.json', 'label': 1}
+Example anomaly score: -0.10579673374192056
+Background score: -0.22574133009074848
+SHAP version: 0.50.0
+                     feature  mean_abs_shap
+                  path_count       0.025956
+          avg_as_path_length       0.018564
+prefixes_with_multiple_paths       0.013416
+        max_paths_per_prefix       0.011970
+          max_as_path_length       0.010469
+       max_alternative_paths       0.009893
+            unique_next_hops       0.008358
+               paths_removed       0.004219
+           best_path_changes       0.002883
+                 paths_added       0.002848
+                prefix_count       0.002427
+          origin_set_changes       0.000218
+           moas_prefix_count       0.000000
+          prefix_appearances       0.000000
+       prefix_disappearances       0.000000
+new_path_to_multipath_prefix       0.000000
